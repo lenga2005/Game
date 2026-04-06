@@ -12,6 +12,12 @@ EditorBuildSettings:
     path: Assets/Scenes/Home.unity
     guid: 5a6b012bf38b8aa4e97002d248b84221
   - enabled: 1
+    path: Assets/Scenes/Skin.unity
+    guid: e4b5a1d2f4334fa0b41ec7f6146a9a1c
+  - enabled: 1
+    path: Assets/Scenes/League.unity
+    guid: 5f5e0c659583cff48ad7e38e63cae2cf
+  - enabled: 1
     path: Assets/Scenes/Splash.unity
     guid: 7e2aa6c827322c14297dbc0b705c2354
   - enabled: 1
